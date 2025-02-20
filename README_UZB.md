@@ -289,7 +289,7 @@ Yana jimjitlik. Bugun SI e’tiborga olmaslik siyasatini tanlaganga o’xshaydi.
 
     Yo’q, bu o’yinlar uchun emas.
 
-***== Quest 6 qabul qilindi. src/matrix\_sort.c dasturini qo’shish, u berilgan matritsani shunday saralashi kerak-ki avval satrdagi elementlarni minimal qiymati keyin esa maksimal qiymati kelsin. Kirishga N va M sonlari beriladi – matritsaning bir maromdaligigi va sonlarning NxM- matritsa elementlari. Matritsa uchun xotira 3 usuldan birida dinamik ajratilishi kerak. Va shuningdek dastur ishining oxirida bo’shatilishi kerak. Har qanday xatolik yuzaga kelganda "n/a" ni chiqaring. ==***
+***== Quest 6 qabul qilindi. src/matrix_sort.c dasturini qo’shish, u berilgan matritsani shunday saralashi kerak-ki avval satrdagi elementlarni minimal qiymati keyin esa maksimal qiymati kelsin. Kirishga N va M sonlari beriladi – matritsaning bir maromdaligigi va sonlarning NxM- matritsa elementlari. Matritsa uchun xotira 3 usuldan birida dinamik ajratilishi kerak. Va shuningdek dastur ishining oxirida bo’shatilishi kerak. Har qanday xatolik yuzaga kelganda "n/a" ni chiqaring. ==***
 
 | Input | Output |
 | ------ | ------ |
@@ -313,7 +313,7 @@ Yana jimjitlik. Bugun SI e’tiborga olmaslik siyasatini tanlaganga o’xshaydi.
     U matritsalarni qo’shish, ularni ko’paytirish va transponlash kabi operatsiyalarni amalga oshirishi va albatta natijani chiqarib berishi kerak. Operatsiyani amalga oshirish imkoni mavjud bo’lmagan taqdirda “n/a” ni chiqar.
     O’lchamlarini va matritsalarni kiritishda operatsiya kodi kiritilishini qo’sh, u yerda 1 – qiymat, 2- ko’paytirish, 3 – transponlash. Shundan keyin men senga barcha kerakli ma’lumotni beraman. Aytgancha, sen sevgan barcha neyron tarmoqlaringni biz matritsalar ko’paytmasi deb hisoblashimizni bilarmiding?
 
-***== Quest 7 qabul qilindi. Uch operatsiyadan birini amalga oshiradigan src/matrix_sort.c dasturini qo’shish: 1- ikkita matritsaning yig'indisi, 2- ko’paytirish yoki 3- transponlash. O’lchamlar va matritsalarni kiritishdan oldin tegishli operatsiya kodi  kiritiladi. Matritsalar oldindagidek to’liq sonli. Qandaydir xatolik yuz berganda “n/a” kiritish. ==***
+***== Quest 7 qabul qilindi. Uch operatsiyadan birini amalga oshiradigan src/matrix_arithmetic.c dasturini qo’shish: 1- ikkita matritsaning yig'indisi, 2- ko’paytirish yoki 3- transponlash. O’lchamlar va matritsalarni kiritishdan oldin tegishli operatsiya kodi  kiritiladi. Matritsalar oldindagidek to’liq sonli. Qandaydir xatolik yuz berganda “n/a” kiritish. ==***
 
 | Kirish ma’lumotlari | Chiqish ma’lumotlari |
 | ------ | ------ |
