@@ -125,7 +125,9 @@ Put the modified program in src/sort.c. Let it be there, just in case.
 allocate the memory for the array dynamically (using the malloc or calloc function).
 The length of the array `n` is specified in stdin prior to inputting the array.
 In case of any error, output "n/a". There should be no line break character at 
-the end of the output==***
+the end of the output. It is forbidden to make system calls using the system() 
+function and other similar functions that can access the system kernel directly. 
+This prohibition applies to all subsequent quests==***
 
 | Input | Output |
 | ------ | ------ |
